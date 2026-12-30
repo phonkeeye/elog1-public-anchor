@@ -1,0 +1,27 @@
+{
+  "anchor_type": "genesis",
+  "contains": "hashes only; no salt, no raw data, no personal data",
+  "date": "2026-12-31",
+  "dod04_design_v031_sha256": "00e22da0d3da202c45904a2aeee8a74d3888636ef3e0381a5a679c40d6a69d83",
+  "interim_anchor": true,
+  "manifest69": {
+    "canonical_sha256": "ddcf8cbd9c83943f02aa1cd094952835b0a27cd3ddc941ba67ad30c839531b69",
+    "count": 69,
+    "file_sha256": "e446ec5223ee78ea2508163dc12a77aaa95ac7b3e6e19e2279c1a67481b76f6a",
+    "version": "elog-manifest-v1-20261228"
+  },
+  "note": "DoD-04 完整实施（加盐承诺+OTS+检查点收据）待独立复审后接入，本条为创世起点锚定，不等于 DoD-04 验收",
+  "script_hash_registry_v2_sha256": "081498f4bc75e66c8855236a4274b681fa308b2c023067799ecf6d296d0e8f40",
+  "scripts_sha256": {
+    "basis_arb_sim.py": "7b3a8a2afce4577548902a45b5fdb0e0272f95dc6b05ab8c79acd2801ff138b9",
+    "funding_arb_sim.py": "5c7a83359ece33f98ba80a4c35818688217f607569d9ca69fbcb580b5fb86d55",
+    "paper_sim.py": "ed741994ffc9433ea329aa592395a4a257922d493c85047fa992a085cc66277b",
+    "stablecoin_flow_sim.py": "571bc95e4b773735aa85e441fddf7da99671add282d4eb2240e92afc5c785e14"
+  },
+  "snapshot_chain_genesis": {
+    "data_date": "2026-12-29",
+    "pre_elog_reconstructed": true,
+    "prev_hash": null,
+    "snapshot_hash": "67f173cce1be3f73d97cf35a6c569b332653f88887f95c2394155b70d549545d"
+  }
+}
